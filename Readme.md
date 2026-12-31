@@ -1,3 +1,6 @@
+# Archival notice
+
+This project is no longer maintained. For up-to-date solution head to https://github.com/psiska/prometheus-garni-exporter
 
 # Garni weather station prometheus exporter
 
